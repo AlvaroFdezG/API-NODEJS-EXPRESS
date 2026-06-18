@@ -1,0 +1,377 @@
+[
+  {
+    "id": 3,
+    "nombre": "Lucía",
+    "apellidos": "Fernández Ruiz",
+    "direccion": "Calle Gran Vía 8, 28013 Madrid",
+    "telefono": "632345680",
+    "email": "lucia.fernandez@example.com",
+    "fechaNacimiento": "1992-03-15",
+    "sueldo": 1950.75,
+    "aficiones": [
+      "pintura",
+      "yoga"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Pedro",
+    "apellidos": "Gómez Torres",
+    "direccion": "Calle Sierpes 22, 41004 Sevilla",
+    "telefono": "642345681",
+    "email": "pedro.gomez@example.com",
+    "fechaNacimiento": "1988-07-30",
+    "sueldo": 1700,
+    "aficiones": [
+      "senderismo",
+      "fotografía",
+      "música"
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Javier",
+    "apellidos": "Hernández Jiménez",
+    "direccion": "Calle Colón 3, 46004 Valencia",
+    "telefono": "662345683",
+    "email": "javier.hernandez@example.com",
+    "fechaNacimiento": "1983-12-22",
+    "sueldo": 2500,
+    "aficiones": [
+      "ciclismo",
+      "ajedrez"
+    ],
+    "Apellidos": 299000.98
+  },
+  {
+    "id": 7,
+    "nombre": "Ana",
+    "apellidos": "Pérez Romero",
+    "direccion": "Calle Uría 10, 33003 Oviedo",
+    "telefono": "672345684",
+    "email": "ana.perez@example.com",
+    "fechaNacimiento": "1998-04-18",
+    "sueldo": 1800,
+    "aficiones": [
+      "fotografía",
+      "viajes",
+      "voluntariado"
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "David",
+    "apellidos": "Sánchez Navarro",
+    "direccion": "Calle San Juan 7, 31001 Pamplona",
+    "telefono": "682345685",
+    "email": "david.sanchez@example.com",
+    "fechaNacimiento": "1987-06-25",
+    "sueldo": 2200,
+    "aficiones": [
+      "running",
+      "videojuegos",
+      "cocina",
+      "lectura"
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Laura",
+    "apellidos": "Ruiz Castro",
+    "direccion": "Calle Real 18, 15003 A Coruña",
+    "telefono": "692345686",
+    "email": "laura.ruiz@example.com",
+    "fechaNacimiento": "1993-08-12",
+    "sueldo": 1750,
+    "aficiones": [
+      "surf",
+      "cine",
+      "lectura"
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Manuel",
+    "apellidos": "Moreno Ortiz",
+    "direccion": "Calle Mayor 5, 03002 Alicante",
+    "telefono": "602345687",
+    "email": "manuel.moreno@example.com",
+    "fechaNacimiento": "1980-02-14",
+    "sueldo": 2300,
+    "aficiones": [
+      "golf",
+      "viajes",
+      "lectura",
+      "música",
+      "tecnología"
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Sara",
+    "apellidos": "Muñoz Iglesias",
+    "direccion": "Calle San Pablo 9, 50003 Zaragoza",
+    "telefono": "612345688",
+    "email": "sara.munoz@example.com",
+    "fechaNacimiento": "1991-10-05",
+    "sueldo": 1800,
+    "aficiones": [
+      "yoga",
+      "lectura",
+      "viajes"
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "Francisco",
+    "apellidos": "Alonso Ramos",
+    "direccion": "Calle Mayor 20, 26001 Logroño",
+    "telefono": "622345689",
+    "email": "francisco.alonso@example.com",
+    "fechaNacimiento": "1982-03-22",
+    "sueldo": 2000,
+    "aficiones": [
+      "senderismo",
+      "cine"
+    ]
+  },
+  {
+    "id": 13,
+    "nombre": "Elena",
+    "apellidos": "Gutiérrez Peña",
+    "direccion": "Calle Ancha 2, 11001 Cádiz",
+    "telefono": "632345690",
+    "email": "elena.gutierrez@example.com",
+    "fechaNacimiento": "1996-07-11",
+    "sueldo": 1750,
+    "aficiones": [
+      "pintura",
+      "baile",
+      "viajes"
+    ]
+  },
+  {
+    "id": 14,
+    "nombre": "Alberto",
+    "apellidos": "Romero Vargas",
+    "direccion": "Calle Nueva 14, 18001 Granada",
+    "telefono": "642345691",
+    "email": "alberto.romero@example.com",
+    "fechaNacimiento": "1989-12-30",
+    "sueldo": 2100,
+    "aficiones": [
+      "fútbol",
+      "tecnología",
+      "música"
+    ]
+  },
+  {
+    "id": 15,
+    "nombre": "Patricia",
+    "apellidos": "Santos León",
+    "direccion": "Calle Mayor 8, 39001 Santander",
+    "telefono": "652345692",
+    "email": "patricia.santos@example.com",
+    "fechaNacimiento": "1994-04-17",
+    "sueldo": 1600,
+    "aficiones": [
+      "lectura",
+      "cine",
+      "viajes"
+    ]
+  },
+  {
+    "id": 16,
+    "nombre": "Miguel",
+    "apellidos": "Castro Molina",
+    "direccion": "Calle Mayor 11, 47001 Valladolid",
+    "telefono": "662345693",
+    "email": "miguel.castro@example.com",
+    "fechaNacimiento": "1986-08-21",
+    "sueldo": 2200,
+    "aficiones": [
+      "ajedrez",
+      "ciclismo"
+    ]
+  },
+  {
+    "id": 17,
+    "nombre": "Isabel",
+    "apellidos": "Vega Herrera",
+    "direccion": "Calle Mayor 6, 24001 León",
+    "telefono": "672345694",
+    "email": "isabel.vega@example.com",
+    "fechaNacimiento": "1993-01-13",
+    "sueldo": 1700,
+    "aficiones": [
+      "baile",
+      "lectura",
+      "voluntariado"
+    ]
+  },
+  {
+    "id": 18,
+    "nombre": "Antonio",
+    "apellidos": "Jiménez Gil",
+    "direccion": "Calle Mayor 13, 02001 Albacete",
+    "telefono": "682345695",
+    "email": "antonio.jimenez@example.com",
+    "fechaNacimiento": "1985-05-29",
+    "sueldo": 1950,
+    "aficiones": [
+      "senderismo",
+      "fotografía"
+    ]
+  },
+  {
+    "id": 19,
+    "nombre": "Cristina",
+    "apellidos": "López Cano",
+    "direccion": "Calle Mayor 17, 37001 Salamanca",
+    "telefono": "692345696",
+    "email": "cristina.lopez@example.com",
+    "fechaNacimiento": "1997-09-03",
+    "sueldo": 1850,
+    "aficiones": [
+      "surf",
+      "cine",
+      "lectura"
+    ]
+  },
+  {
+    "id": 20,
+    "nombre": "Pablo",
+    "apellidos": "Ortega Ruiz",
+    "direccion": "Calle Mayor 19, 31001 Pamplona",
+    "telefono": "602345697",
+    "email": "pablo.ortega@example.com",
+    "fechaNacimiento": "1984-11-15",
+    "sueldo": 2300,
+    "aficiones": [
+      "golf",
+      "viajes",
+      "lectura"
+    ]
+  },
+  {
+    "id": 21,
+    "nombre": "Raquel",
+    "apellidos": "Serrano Domínguez",
+    "direccion": "Calle Mayor 21, 41001 Sevilla",
+    "telefono": "612345698",
+    "email": "raquel.serrano@example.com",
+    "fechaNacimiento": "1992-06-08",
+    "sueldo": 1750,
+    "aficiones": [
+      "yoga",
+      "lectura",
+      "viajes"
+    ]
+  },
+  {
+    "id": 22,
+    "nombre": "Álvaro",
+    "apellidos": "Molina Cruz",
+    "direccion": "Calle Mayor 23, 29005 Málaga",
+    "telefono": "622345699",
+    "email": "alvaro.molina@example.com",
+    "fechaNacimiento": "1987-02-19",
+    "sueldo": 2100,
+    "aficiones": [
+      "fútbol",
+      "tecnología",
+      "música"
+    ]
+  },
+  {
+    "id": 23,
+    "nombre": "Beatriz",
+    "apellidos": "Cruz Ramos",
+    "direccion": "Calle Mayor 25, 46004 Valencia",
+    "telefono": "632345600",
+    "email": "beatriz.cruz@example.com",
+    "fechaNacimiento": "1995-12-25",
+    "sueldo": 1600,
+    "aficiones": [
+      "lectura",
+      "cine",
+      "viajes"
+    ]
+  },
+  {
+    "id": 24,
+    "nombre": "Sergio",
+    "apellidos": "Navarro Flores",
+    "direccion": "Calle Mayor 27, 33003 Oviedo",
+    "telefono": "642345601",
+    "email": "sergio.navarro@example.com",
+    "fechaNacimiento": "1983-03-14",
+    "sueldo": 2200,
+    "aficiones": [
+      "ajedrez",
+      "ciclismo"
+    ]
+  },
+  {
+    "id": 25,
+    "nombre": "Marta",
+    "apellidos": "Peña Ramos",
+    "direccion": "Calle Mayor 29, 15003 A Coruña",
+    "telefono": "652345602",
+    "email": "marta.pena@example.com",
+    "fechaNacimiento": "1996-07-11",
+    "sueldo": 1750,
+    "aficiones": [
+      "pintura",
+      "baile",
+      "viajes"
+    ]
+  },
+  {
+    "id": 26,
+    "nombre": "Nuevo",
+    "apellidos": "Nuevo",
+    "direccion": "Calle Mayor 12, 28013 Madrid",
+    "telefono": "612345678",
+    "email": "maria.garcia@example.com",
+    "fechaNacimiento": "1990-05-20",
+    "sueldo": 1850.5,
+    "aficiones": [
+      "deporte"
+    ]
+  },
+  {
+    "id": 27,
+    "nombre": "Pepito",
+    "apellidos": "Martínez Sánchez",
+    "direccion": "Avenida de la Constitución 45, 41001 Sevilla",
+    "telefono": "622345679",
+    "email": "juan.martinez@example.com",
+    "fechaNacimiento": "1985-11-02T00:00:00.000Z",
+    "sueldo": 2100,
+    "aficiones": [
+      "fútbol",
+      "cine",
+      "cocina"
+    ]
+  },
+  {
+    "id": 28,
+    "nombre": "Jaime",
+    "apellidos": "Jaimeson Jr",
+    "direccion": "Calle Sierpes 22, 41004 Sevilla",
+    "telefono": "642345681",
+    "email": "pedro.gomez@example.com",
+    "fechaNacimiento": "1988-07-30",
+    "sueldo": 1700,
+    "aficiones": [
+      "senderismo",
+      "fotografía",
+      "música"
+    ]
+  },
+  {
+    "nombre": "Jaime",
+    "id": 29
+  }
+]

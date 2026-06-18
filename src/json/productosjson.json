@@ -1,0 +1,140 @@
+[
+  {
+    "id": 2,
+    "nombre": "Teclado mecánico Corsair K95 RGB",
+    "unidades": 32,
+    "precio": 179.99
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor LG UltraWide 34 pulgadas",
+    "unidades": 18,
+    "precio": 449.99
+  },
+  {
+    "id": 4,
+    "nombre": "Disco SSD Samsung 970 EVO 1TB",
+    "unidades": 67,
+    "precio": 129.99
+  },
+  {
+    "id": 5,
+    "nombre": "Memoria RAM Corsair Vengeance 16GB DDR4",
+    "unidades": 89,
+    "precio": 74.99
+  },
+  {
+    "id": 6,
+    "nombre": "Tarjeta gráfica NVIDIA RTX 4070",
+    "unidades": 12,
+    "precio": 649.99
+  },
+  {
+    "id": 7,
+    "nombre": "Procesador AMD Ryzen 7 5800X",
+    "unidades": 24,
+    "precio": 299.99
+  },
+  {
+    "id": 8,
+    "nombre": "Placa base ASUS ROG Strix B550",
+    "unidades": 15,
+    "precio": 189.99
+  },
+  {
+    "id": 10,
+    "nombre": "Caja PC NZXT H510 Elite",
+    "unidades": 28,
+    "precio": 149.99
+  },
+  {
+    "id": 11,
+    "nombre": "Webcam Logitech C920 HD Pro",
+    "unidades": 56,
+    "precio": 79.99
+  },
+  {
+    "id": 12,
+    "nombre": "Auriculares gaming HyperX Cloud II",
+    "unidades": 73,
+    "precio": 99.99
+  },
+  {
+    "id": 13,
+    "nombre": "Micrófono Blue Yeti USB",
+    "unidades": 34,
+    "precio": 129.99
+  },
+  {
+    "id": 14,
+    "nombre": "Router WiFi 6 TP-Link Archer AX50",
+    "unidades": 42,
+    "precio": 119.99
+  },
+  {
+    "id": 15,
+    "nombre": "Disco duro externo Seagate 4TB",
+    "unidades": 61,
+    "precio": 99.99
+  },
+  {
+    "id": 16,
+    "nombre": "Alfombrilla gaming XXL Razer Goliathus",
+    "unidades": 95,
+    "precio": 34.99
+  },
+  {
+    "id": 17,
+    "nombre": "Hub USB-C 7 puertos Anker",
+    "unidades": 78,
+    "precio": 49.99
+  },
+  {
+    "id": 18,
+    "nombre": "Cable HDMI 2.1 certificado 2 metros",
+    "unidades": 124,
+    "precio": 19.99
+  },
+  {
+    "id": 19,
+    "nombre": "Silla gaming DXRacer Formula Series",
+    "unidades": 9,
+    "precio": 349.99
+  },
+  {
+    "id": 20,
+    "nombre": "Sistema refrigeración líquida Cooler Master",
+    "unidades": 21,
+    "precio": 159.99
+  },
+  {
+    "id": 21,
+    "nombre": "Portátil ASUS TUF Gaming 15.6 pulgadas",
+    "unidades": 14,
+    "precio": 1199.99
+  },
+  {
+    "id": 22,
+    "nombre": "Tablet Samsung Galaxy Tab S8",
+    "unidades": 26,
+    "precio": 699.99
+  },
+  {
+    "id": 23,
+    "nombre": "Impresora multifunción HP LaserJet Pro",
+    "unidades": 17,
+    "precio": 249.99
+  },
+  {
+    "id": 24,
+    "nombre": "Switch de red Gigabit 8 puertos",
+    "unidades": 38,
+    "precio": 39.99
+  },
+  {
+    "id": 25,
+    "nombre": "Pendrive USB 3.0 SanDisk 128GB",
+    "unidades": 1,
+    "precio": 24.99
+  }
+]
